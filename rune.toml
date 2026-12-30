@@ -1,0 +1,10 @@
+[project]
+name = "template"
+version = "0.1.0"
+# Rune versions the project works with.
+rune = "0.0.2"
+
+[mods]
+# The mods the project is made of, from a registry or a local directory:
+# physics = "1.2"
+spinner = { path = "mods/spinner" }

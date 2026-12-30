@@ -1,0 +1,10 @@
+[mod]
+name = "spinner"
+version = { from = "Cargo.toml" }
+description = "Spawns text and turns it every frame"
+# The wasm component to load, which `rune run` builds.
+entry = "spinner.wasm"
+
+[compat]
+# Rune versions the mod works with.
+rune = "0.0.2"
