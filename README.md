@@ -1,32 +1,29 @@
-# Rune project template
+# Rune project templates
 
-A small [Rune](https://github.com/runeengine/rune) project to start from: a mod written in Rust
-spawns text and turns it every frame.
+Projects to start from with [Rune](https://github.com/runeengine/rune):
 
-## Using it
+| Template | What it is |
+| --- | --- |
+| [`2d`](2d) | Text that a mod written in Rust turns every frame |
+
+```sh
+rune new my_game --template runeengine/templates/2d
+cd my_game
+rune run
+```
 
 This needs [Git](https://git-scm.com/), [Rust](https://rustup.rs) with its target for WebAssembly
 components (`rustup target add wasm32-wasip2`), and
 [`rune`](https://docs.runeengine.org/installing.html) newer than 0.1.3, the first with
 `--template`.
 
-```sh
-rune new my_game --template runeengine/template
-cd my_game
-rune run
-```
+## Adding a template
 
-`rune run` builds the mod and opens a window. After a change to the mod, run it again.
-
-## What is in it
-
-- `rune.toml`: the project, with the mods it is made of.
-- `mods/spinner`: the mod. Its systems are in `src/lib.rs`, and are named in `wit/world.wit`.
-- `assets`: the files of the project.
-
-To go on, read [Writing a mod](https://docs.runeengine.org/writing-a-mod.html), and replace this
-file with one about your project.
+Each is a directory here with a `rune.toml`. Only that directory is copied to a new project, so
+its mods, `.gitignore` and README have to be in it. When a new runtime comes out, raise `rune` in
+the `rune.toml` of each and in the `rmod.toml` of its mods.
 
 ## License
 
-The template is under the MIT license or the Apache License 2.0, at your option, as Rune is.
+The templates are under the [MIT license](LICENSE-MIT) or the
+[Apache License 2.0](LICENSE-APACHE), at your option.
