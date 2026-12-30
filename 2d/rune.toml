@@ -1,6 +1,8 @@
 [project]
 name = "template"
 version = "0.1.0"
+
+[compat]
 # Rune versions the project works with.
 rune = "0.0.2"
 
